@@ -1,18 +1,18 @@
 {
-  "name": "react-swipe-stack",
+  "name": "react-swipe-motion",
   "version": "1.0.0",
   "description": "A premium Tinder-style swipeable card stack for React with 4 signature exit animations: Paper Tear, Confetti Burst, Sparkle Dissolve, and Shatter.",
   "author": "DevCodeSpace <npm@devcodespace.com>",
   "license": "MIT",
-  "main": "dist/react-swipe-stack.umd.js",
-  "module": "dist/react-swipe-stack.es.js",
-  "style": "dist/react-swipe-stack.css",
+  "main": "dist/react-swipe-motion.umd.js",
+  "module": "dist/react-swipe-motion.es.js",
+  "style": "dist/react-swipe-motion.css",
   "exports": {
     ".": {
-      "import": "./dist/react-swipe-stack.es.js",
-      "require": "./dist/react-swipe-stack.umd.js"
+      "import": "./dist/react-swipe-motion.es.js",
+      "require": "./dist/react-swipe-motion.umd.js"
     },
-    "./dist/react-swipe-stack.css": "./dist/react-swipe-stack.css"
+    "./dist/react-swipe-motion.css": "./dist/react-swipe-motion.css"
   },
   "files": [
     "dist",
@@ -25,17 +25,22 @@
     "tinder",
     "framer-motion",
     "paper-tear",
+    "confetti",
+    "shatter",
+    "sparkle",
+    "animation",
+    "gesture",
     "ui",
     "components"
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/DevCodeSpace/react-swipe-stack.git"
+    "url": "git+https://github.com/DevCodeSpace/react-swipe-motion.git"
   },
   "bugs": {
-    "url": "https://github.com/DevCodeSpace/react-swipe-stack/issues"
+    "url": "https://github.com/DevCodeSpace/react-swipe-motion/issues"
   },
-  "homepage": "https://github.com/DevCodeSpace/react-swipe-stack#readme",
+  "homepage": "https://github.com/DevCodeSpace/react-swipe-motion#readme",
   "type": "module",
   "scripts": {
     "build": "vite build",

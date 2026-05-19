@@ -2,12 +2,12 @@
 
 **A premium Tinder-style swipeable card stack component for React**
 
-[![npm version](https://img.shields.io/npm/v/react-swipe-stack?style=flat-square&color=7e6bf5)](https://www.npmjs.com/package/react-swipe-stack)
-[![npm downloads](https://img.shields.io/npm/dm/react-swipe-stack?style=flat-square&color=7e6bf5)](https://www.npmjs.com/package/react-swipe-stack)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/react-swipe-stack?style=flat-square&color=7e6bf5)](https://bundlephobia.com/package/react-swipe-stack)
+[![npm version](https://img.shields.io/npm/v/react-swipe-motion?style=flat-square&color=7e6bf5)](https://www.npmjs.com/package/react-swipe-motion)
+[![npm downloads](https://img.shields.io/npm/dm/react-swipe-motion?style=flat-square&color=7e6bf5)](https://www.npmjs.com/package/react-swipe-motion)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/react-swipe-motion?style=flat-square&color=7e6bf5)](https://bundlephobia.com/package/react-swipe-motion)
 [![React](https://img.shields.io/badge/React-18%20%7C%2019-61dafb?style=flat-square)](https://react.dev/)
-[![license](https://img.shields.io/npm/l/react-swipe-stack?style=flat-square&color=22c55e)](https://github.com/DevCodeSpace/react-swipe-stack/blob/main/LICENSE)
-[![GitHub](https://img.shields.io/badge/GitHub-DevCodeSpace-181717?style=flat-square&logo=github)](https://github.com/DevCodeSpace/react-swipe-stack)
+[![license](https://img.shields.io/npm/l/react-swipe-motion?style=flat-square&color=22c55e)](https://github.com/DevCodeSpace/react-swipe-motion/blob/main/LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-DevCodeSpace-181717?style=flat-square&logo=github)](https://github.com/DevCodeSpace/react-swipe-motion)
 
 Powered by Framer Motion · 4 Signature Exit Animations · Physics-based spring engine · Headless-ready
 
@@ -19,7 +19,7 @@ Powered by Framer Motion · 4 Signature Exit Animations · Physics-based spring 
 
 ### Preview
 
-<img src="https://raw.githubusercontent.com/DevCodeSpace/react-swipe-stack/main/public/screenshots/preview.png" width="480" alt="react-swipe-stack preview" />
+<img src="https://raw.githubusercontent.com/DevCodeSpace/react-swipe-motion/main/public/screenshots/preview.png" width="480" alt="react-swipe-motion preview" />
 
 </div>
 
@@ -47,13 +47,13 @@ Powered by Framer Motion · 4 Signature Exit Animations · Physics-based spring 
 
 ```bash
 # npm
-npm install react-swipe-stack
+npm install react-swipe-motion
 
 # yarn
-yarn add react-swipe-stack
+yarn add react-swipe-motion
 
 # pnpm
-pnpm add react-swipe-stack
+pnpm add react-swipe-motion
 ```
 
 > **Peer dependencies required:** `react >= 18.0.0` and `framer-motion >= 11.0.0`
@@ -63,8 +63,8 @@ pnpm add react-swipe-stack
 ## 🚀 Quick Start
 
 ```jsx
-import { SwipeStack } from 'react-swipe-stack'
-import 'react-swipe-stack/dist/react-swipe-stack.css'
+import { SwipeStack } from 'react-swipe-motion'
+import 'react-swipe-motion/dist/react-swipe-motion.css'
 
 const cards = [
   { id: 1, name: 'Mia', bio: 'Coffee lover and sunset chaser.' },
@@ -171,7 +171,7 @@ Every direction has a signature animation — **all enabled by default, zero con
 
 ```jsx
 import { useRef } from 'react'
-import { SwipeStack } from 'react-swipe-stack'
+import { SwipeStack } from 'react-swipe-motion'
 
 function App() {
   const stackRef = useRef(null)
@@ -231,7 +231,7 @@ import {
   ConfettiBurst,
   Shatter,
   SparkleDissolve,
-} from 'react-swipe-stack'
+} from 'react-swipe-motion'
 
 // Use them standalone inside your own overlays
 <ConfettiBurst onComplete={() => console.log('done!')} />
@@ -255,8 +255,8 @@ import {
 
 ```bash
 # Clone the repo
-git clone https://github.com/DevCodeSpace/react-swipe-stack.git
-cd react-swipe-stack
+git clone https://github.com/DevCodeSpace/react-swipe-motion.git
+cd react-swipe-motion
 
 # Install dependencies
 npm install --legacy-peer-deps
@@ -271,9 +271,9 @@ npm run build
 
 Contributions, issues and feature requests are welcome!
 
-- [Report a bug](https://github.com/DevCodeSpace/react-swipe-stack/issues)
-- [Request a feature](https://github.com/DevCodeSpace/react-swipe-stack/issues)
-- [View source](https://github.com/DevCodeSpace/react-swipe-stack)
+- [Report a bug](https://github.com/DevCodeSpace/react-swipe-motion/issues)
+- [Request a feature](https://github.com/DevCodeSpace/react-swipe-motion/issues)
+- [View source](https://github.com/DevCodeSpace/react-swipe-motion)
 
 ---
 
@@ -285,10 +285,10 @@ MIT © [DevCodeSpace](https://github.com/DevCodeSpace)
 
 <div align="center">
 
-If this package helps your project, consider giving it a ⭐ on [GitHub](https://github.com/DevCodeSpace/react-swipe-stack).
+If this package helps your project, consider giving it a ⭐ on [GitHub](https://github.com/DevCodeSpace/react-swipe-motion).
 
 **Built with React + Framer Motion · Maintained by [DevCodeSpace](https://github.com/DevCodeSpace)**
 
-[GitHub](https://github.com/DevCodeSpace/react-swipe-stack) · [npm](https://www.npmjs.com/package/react-swipe-stack) · [Report Issue](https://github.com/DevCodeSpace/react-swipe-stack/issues)
+[GitHub](https://github.com/DevCodeSpace/react-swipe-motion) · [npm](https://www.npmjs.com/package/react-swipe-motion) · [Report Issue](https://github.com/DevCodeSpace/react-swipe-motion/issues)
 
 </div>

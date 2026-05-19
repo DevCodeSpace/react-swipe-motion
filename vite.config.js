@@ -6,9 +6,9 @@ export default defineConfig({
   build: {
     lib: {
       entry: "src/index.js",
-      name: "ReactSwipeStack",
+      name: "ReactSwipeMotion",
       formats: ["es", "umd"],
-      fileName: (format) => `react-swipe-stack.${format}.js`,
+      fileName: (format) => `react-swipe-motion.${format}.js`,
     },
     rollupOptions: {
       external: ["react", "react-dom", "framer-motion"],
