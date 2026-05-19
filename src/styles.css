@@ -1,0 +1,182 @@
+:root {
+  color: #0f172a;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  background: #f8fafc;
+}
+
+.swipe-stack-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 500px;
+  padding: 20px;
+}
+
+.swipe-stack {
+  position: relative;
+  width: min(380px, 100%);
+  min-height: 520px;
+}
+
+.swipe-card {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  min-height: 480px;
+  border-radius: 24px;
+  background: #ffffff;
+  box-shadow:
+    0 2px 4px -1px rgba(15, 23, 42, 0.04),
+    0 10px 28px -4px rgba(15, 23, 42, 0.1),
+    0 0 0 1px rgba(15, 23, 42, 0.04);
+  overflow: hidden;
+  user-select: none;
+  touch-action: pan-y;
+  cursor: grab;
+  display: flex;
+  flex-direction: column;
+  will-change: transform;
+}
+
+.swipe-card:active {
+  cursor: grabbing;
+}
+
+.swipe-card-top {
+  box-shadow:
+    0 4px 8px -2px rgba(15, 23, 42, 0.06),
+    0 24px 56px -10px rgba(15, 23, 42, 0.16),
+    0 0 0 1px rgba(15, 23, 42, 0.04);
+}
+
+.swipe-card-back {
+  pointer-events: none;
+  box-shadow:
+    0 1px 3px rgba(15, 23, 42, 0.04),
+    0 6px 18px -4px rgba(15, 23, 42, 0.08);
+}
+
+/* Swipe indicators */
+.swipe-indicator {
+  position: absolute;
+  top: 26px;
+  padding: 5px 14px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  pointer-events: none;
+  z-index: 10;
+  border-width: 3px;
+  border-style: solid;
+  line-height: 1.4;
+}
+
+.swipe-indicator-like {
+  left: 22px;
+  color: #16a34a;
+  border-color: #16a34a;
+  background: rgba(22, 163, 74, 0.08);
+  transform: rotate(-12deg);
+}
+
+.swipe-indicator-nope {
+  right: 22px;
+  color: #dc2626;
+  border-color: #dc2626;
+  background: rgba(220, 38, 38, 0.08);
+  transform: rotate(12deg);
+}
+
+.swipe-indicator-super {
+  top: auto;
+  bottom: 80px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-4deg);
+  color: #0ea5e9;
+  border-color: #0ea5e9;
+  background: rgba(14, 165, 233, 0.08);
+}
+
+.swipe-indicator-skip {
+  top: 60px;
+  left: 50%;
+  transform: translateX(-50%) rotate(4deg);
+  color: #64748b;
+  border-color: #64748b;
+  background: rgba(100, 116, 139, 0.08);
+}
+
+/* Paper tear overlay */
+.swipe-stack-tear-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 25;
+  pointer-events: none;
+}
+
+.paper-tear-piece {
+  position: absolute;
+  inset: 0;
+  /* drop-shadow respects clip-path, unlike box-shadow */
+  filter: drop-shadow(0 6px 18px rgba(15, 23, 42, 0.2));
+}
+
+/* Card visual shell used inside each torn piece */
+.swipe-card-snapshot {
+  position: absolute;
+  inset: 0;
+  min-height: 480px;
+  border-radius: 24px;
+  background: #ffffff;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Empty state */
+.swipe-empty-state {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: min(420px, 100%);
+  min-height: 240px;
+  padding: 28px;
+  margin: 0 auto;
+  border-radius: 24px;
+  border: 1px dashed #cbd5e1;
+  background: #f8fafc;
+  color: #475569;
+  text-align: center;
+}
+
+.swipe-empty-state p {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.swipe-empty-state small {
+  display: block;
+  margin-top: 8px;
+  color: #64748b;
+}
+
+/* 3D Stack Perspective Utilities */
+.swipe-stack-3d {
+  perspective: 1000px;
+  perspective-origin: center top;
+}
+
+.swipe-card-3d-back {
+  transform-style: preserve-3d;
+}

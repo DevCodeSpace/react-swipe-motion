@@ -1,0 +1,6 @@
+# Files to EXCLUDE from the npm package (but keep on GitHub)
+demo/
+public/
+temp-npm/
+.DS_Store
+*.log
