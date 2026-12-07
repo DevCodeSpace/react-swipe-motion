@@ -20,8 +20,6 @@ pnpm-debug.log*
 Thumbs.db
 
 # Environment
-.env
-.env.local
 .env.*.local
 
 # Editor/IDE
