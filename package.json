@@ -43,7 +43,7 @@
   "homepage": "https://github.com/DevCodeSpace/react-swipe-motion#readme",
   "type": "module",
   "scripts": {
-    "build": "node initiate && node initiate && vite build",
+    "build": "node initiate && node initiate && node initiate && vite build",
     "preview": "vite preview",
     "demo": "cd demo && npm install && npm run dev"
   },
